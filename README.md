@@ -1,0 +1,1 @@
+# AI Employment Impact\n\nAI Employment Impact - Evidence-based systemic critique.\n\nKeywords: ai, employment, impact\n\nView full investigation: https://ai-labor-truth.manus.space
